@@ -1,6 +1,6 @@
 # Database Tables
 
-## listings
+## `listings`
 | column       | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
