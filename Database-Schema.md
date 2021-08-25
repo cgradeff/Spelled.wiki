@@ -1,6 +1,19 @@
 # Database Tables
 
-## `listings`
+### `users`
+| column            | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on `username`, `email`, `session_token` `unique: true`
+
+### `listings`
 | column       | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
@@ -17,4 +30,5 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-index on `title`, `body`, `price`, `condition`, `color`, `rarity`, `types`, `mana`
++ index on `title`, `body`, `price`, `condition`, `color`, `rarity`, `types`, `mana`
++ `author_id` references `users`
