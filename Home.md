@@ -1,6 +1,6 @@
 Welcome to the Growled wiki!
 
-# Growled
+# Spelled
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
