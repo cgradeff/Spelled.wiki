@@ -1,5 +1,8 @@
 # MVPs
 #### 1. New account creation, login, and guest/demo login (9/3/2021 - 9/4/2021, 2 days)
++ Users can sign up, sign in, log out
++ Users can use a demo login to try the site
++ Users can only view listings and comments on listings unless they are logged in
 #### 2. Post and edit listings (9/5/2021 - 9/7/2021, 3 days)
 + Logged in users can post listings
 + Logged in users can edit their own listings
