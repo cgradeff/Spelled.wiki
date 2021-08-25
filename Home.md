@@ -1,4 +1,4 @@
-Welcome to the Growled wiki!
+Welcome to the Spelled wiki!
 
 # Spelled Design Documents
 
