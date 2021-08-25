@@ -16,3 +16,5 @@
 | `mana`       | integer   | indexed               |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
+
+index on `title`, `body`, `price`, `condition`, `color`, `rarity`, `types`, `mana`
