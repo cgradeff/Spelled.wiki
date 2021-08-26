@@ -32,3 +32,17 @@
 
 + index on `title`, `body`, `price`, `condition`, `color`, `rarity`, `types`, `mana`
 + `author_id` references `users`
+
+### `comments`
+| column       | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | text      | not null                       |
+| `author_id`  | integer   | not null, indexed, foreign key |
+| `list_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
++ index on `author_id`, `list_id`
++ `author_id` referances `users`
++ `list_id` referances `listings`
