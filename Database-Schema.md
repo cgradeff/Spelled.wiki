@@ -22,6 +22,7 @@
 | `body`       | text      | not null, indexed     |
 | `price`      | integer   | not null, indexed     |
 | `offer`      | boolean   | not null              |
+| `sold`       | boolean   | not null, indexed     |
 | `condition`  | string    | not null, indexed     |
 | `color`      | string    | not null, indexed     |
 | `rarity`     | string    | not null, indexed     |
@@ -30,7 +31,7 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-+ index on `title`, `body`, `price`, `condition`, `color`, `rarity`, `types`, `mana`
++ index on `title`, `body`, `price`, `condition`, `color`, `rarity`, `types`, `mana`, `sold`
 + `author_id` references `users`
 
 ### `messages`
