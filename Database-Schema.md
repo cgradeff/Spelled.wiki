@@ -33,6 +33,22 @@
 + index on `title`, `body`, `price`, `condition`, `color`, `rarity`, `types`, `mana`
 + `author_id` references `users`
 
+### `messages`
+| column       | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | text      | not null                       |
+| `from_id`    | integer   | not null, indexed, foreign key |
+| `to_id`      | integer   | not null, indexed, foreign key |
+| `list_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
++ index on `from_id`, `to_id`, `list_id`
++ `from_id` references `users` (user sending the message)
++ `to_id` references `users` (user recieving the message)
++ `list_id` references `listings` (the listing that was messaged about)
+
 ### `comments`
 | column       | data type | details                        |
 |--------------|-----------|--------------------------------|
