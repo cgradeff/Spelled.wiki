@@ -6,6 +6,7 @@
 #### 2. Post and edit listings (9/5/2021 - 9/7/2021, 3 days)
 + Logged in users can post listings
 + Logged in users can edit their own listings
++ Logged in users can delete their own listings
 + Users can view listings 
 #### 3. Shop interface (9/7/2021 - 9/8/2021, 2 days)
 + Logged in users can purchase items 
