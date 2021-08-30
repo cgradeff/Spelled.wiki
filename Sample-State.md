@@ -5,17 +5,17 @@
             1: {
                 id: 1,
                 username: 'mooshi',
-                email: 'moominismean@gmail.com',
+                email: 'moominismean@gmail.com'
             }
             2: {
                 id: 2,
                 username: 'thea',
-                email: 'landfalcon@gmail.com',
+                email: 'landfalcon@gmail.com'
             }
             3: {
                 id: 3,
                 username: 'fugi',
-                email: 'distinguishedgentleman@gmail.com',
+                email: 'distinguishedgentleman@gmail.com'
             }
         }
 
@@ -25,42 +25,42 @@
                 author_id: 1,
                 title: 'Belbe, Corrupted Observer',
                 body: '',
-                price: '$5.00'
+                price: '$5.00',
                 offer: true,
                 sold: false,
                 condition: 'new',
                 color: ['black', 'green'],
                 rarity: 'rare',
                 types: ['Legendary Creature'],
-                mana: 2,
+                mana: 2
             }
             2: {
                 id: 2,
                 author_id: 1,
                 title: 'Archon of Cruelty',
-                body: 'one of my favorite cards in a belbe deck, also has an old boarder'
-                price: '$50.00'
+                body: 'one of my favorite cards in a belbe deck, also has an old boarder',
+                price: '$50.00',
                 offer: true,
                 sold: false,
                 condition: 'used',
                 color: ['black'],
                 rarity: 'mythic rare',
                 types: ['Creature'],
-                mana: 8,
+                mana: 8
             }
             3: {
                 id: 3,
                 author_id: 2,
                 title: 'Tuvasa the Sunlit',
-                body: 'super sick commander'
-                price: '$100.00'
+                body: 'super sick commander',
+                price: '$100.00',
                 offer: false,
                 sold: false,
                 condition: 'like-new',
                 color: ['green', 'white', 'blue'],
                 rarity: 'mythic rare',
                 types: ['Legendary Creature'],
-                mana: 3,
+                mana: 3
             }
         }
 
