@@ -19,7 +19,7 @@
 | `id`         | integer   | not null, primary key |
 | `author_id`  | integer   | not null, foreign key |
 | `title`      | string    | not null, indexed     |
-| `body`       | text      | not null, indexed     |
+| `body`       | text      |                       |
 | `price`      | integer   | not null, indexed     |
 | `offer`      | boolean   | not null              |
 | `sold`       | boolean   | not null, indexed     |
