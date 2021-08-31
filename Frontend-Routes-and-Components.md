@@ -7,4 +7,7 @@
     + `ListingsIndexItem`
 + `/listings/new`
   + `ListForm`
-+ `/users/:userId/listings`
++ `/users/:userId/listings/:listId`
+  + `ListShow`
++ `/users/:userId/listings/:listId/edit`
+  + `ListForm`
