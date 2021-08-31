@@ -1,1 +1,10 @@
-sup
++ `/`
+++ `Slash`
++ `/users/:userId`
+++ `Messages`
+++ `Favorites`
+++ `ListingsIndex`
++++ `ListingsIndexItem`
++ `/listings/new`
+++ `ListForm`
++ `/users/:userId/listings`
