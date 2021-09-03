@@ -1,8 +1,10 @@
+### Frontend Routes
 + `/`
-  + `Slash`
+  + `Splash`
   + `NavBar`
 + `/users/:userId`
   + `Messages`
+  + `Reviews`
   + `Favorites`
   + `ListingsIndex`
     + `ListingsIndexItem`
@@ -13,3 +15,7 @@
 + `/users/:userId/listings/:listId/edit`
   + `ListForm`
 
+### Modals
++ `Login` Modal
++ `Signup` Modal
++ `Messages` Modal
