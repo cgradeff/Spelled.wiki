@@ -1,6 +1,6 @@
 Welcome to the Spelled wiki!
 
-[Spelled Live]
+[Spelled Live]()
 
 # Spelled Design Documents
 
