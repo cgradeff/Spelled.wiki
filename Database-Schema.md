@@ -79,3 +79,9 @@
 
 
 ![Magic Card Anatomy](https://static.wikia.nocookie.net/mtgsalvation_gamepedia/images/2/2c/Parts_of_a_Magic_card.jpg/revision/latest?cb=20130110051734)
+
+
+
+
+
+image from https://mtg.fandom.com/wiki/Parts_of_a_card?file=Parts_of_a_Magic_card.jpg
