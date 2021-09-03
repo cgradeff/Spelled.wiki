@@ -1,5 +1,6 @@
 + `/`
   + `Slash`
+  + `NavBar`
 + `/users/:userId`
   + `Messages`
   + `Favorites`
@@ -11,3 +12,4 @@
   + `ListShow`
 + `/users/:userId/listings/:listId/edit`
   + `ListForm`
+
