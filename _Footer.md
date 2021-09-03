@@ -1,1 +1,1 @@
-image from https://mtg.fandom.com/wiki/Parts_of_a_card?file=Parts_of_a_Magic_card.jpg
+ 
