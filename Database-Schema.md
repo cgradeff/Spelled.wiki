@@ -76,3 +76,6 @@
 + index on `user_id`, `list_id`
 + `user_id` references `users`
 + `list_id` references `listings`
+
+
+![Magic Card Anatomy](https://static.wikia.nocookie.net/mtgsalvation_gamepedia/images/2/2c/Parts_of_a_Magic_card.jpg/revision/latest?cb=20130110051734)
