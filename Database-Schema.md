@@ -50,6 +50,19 @@
 + `to_id` references `users` (user recieving the message)
 + `list_id` references `listings` (the listing that was messaged about)
 
+### `reviews`
+| column       | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `list_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
++ index on `user_id`, `list_id`
++ `user_id` references `users`
++ `list_id` references `listings`
+
 ### `comments`
 | column       | data type | details                        |
 |--------------|-----------|--------------------------------|
