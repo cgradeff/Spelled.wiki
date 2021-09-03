@@ -1,5 +1,7 @@
 Welcome to the Spelled wiki!
 
+[Spelled Live]
+
 # Spelled Design Documents
 
 + [MVP List](mvp-list)
